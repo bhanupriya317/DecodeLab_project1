@@ -1,0 +1,95 @@
+[2026-07-22 16:53:53] USER: menu
+[2026-07-22 16:53:53] BOT:  Our Menu:
+  - Margherita ($10)
+  - Pepperoni ($12)
+  - Veggie ($11)
+  - BBQ Chicken ($13)
+Type 'order' whenever you're ready!
+
+[2026-07-22 16:54:13] USER: order
+[2026-07-22 16:54:13] BOT:  Great! Which pizza would you like? (Margherita, Pepperoni, Veggie, or BBQ Chicken)
+
+[2026-07-22 16:54:29] USER: BBQ Chicken
+[2026-07-22 16:54:29] BOT:  Awesome choice! What size would you like for your Bbq Chicken? (Small, Medium, Large)
+
+[2026-07-22 16:54:37] USER: large
+[2026-07-22 16:54:37] BOT:  Order Summary: Large Bbq Chicken Pizza.
+Total Amount: $19.50
+Type 'yes' or 'confirm' to place the order, or 'cancel' to abort.
+
+[2026-07-22 16:54:44] USER: yes
+[2026-07-22 16:54:44] BOT:  Order placed successfully! Your Large Bbq Chicken will be ready in 20 minutes!
+
+[2026-07-26 12:17:05] USER: menu
+[2026-07-26 12:17:05] BOT:  📋 --- MENU & PRICES ---
+  Pizzas: Margherita ($10), Pepperoni ($12), Veggie ($11), BBQ Chicken ($13), Paneer Tikka ($12.5), Hawaiian ($13.5)
+  Sizes: Small, Medium (+25%), Large (+50%)
+  Toppings ($1-$1.5): Extra Cheese, Mushrooms, Olives, Jalapenos
+  Drinks ($1-$2.5): Coke, Sprite, Iced Tea, Water
+Type 'order' to build your pizza!
+
+[2026-07-26 12:17:22] USER: deals
+[2026-07-26 12:17:22] BOT:  🔥 Today's Special Deals:
+  1. Combo: Get any Medium Pizza + Drink + Extra Cheese for 15% off!
+  2. Family: Buy 2 Large Pizzas, get 2 Drinks free!
+
+[2026-07-26 12:17:34] USER: Family
+[2026-07-26 12:17:34] BOT:  I'm not sure I understand. Ask for 'menu', 'deals', 'hours', 'history', or type 'order'!
+
+[2026-07-26 12:18:59] USER: menu
+[2026-07-26 12:18:59] BOT:  📋 --- MENU & PRICES ---
+  Pizzas: Margherita ($10), Pepperoni ($12), Veggie ($11), BBQ Chicken ($13), Paneer Tikka ($12.5), Hawaiian ($13.5)
+  Sizes: Small, Medium (+25%), Large (+50%)
+  Toppings ($1-$1.5): Extra Cheese, Mushrooms, Olives, Jalapenos
+  Drinks ($1-$2.5): Coke, Sprite, Iced Tea, Water
+Type 'order' or select a deal to build your meal!
+
+[2026-07-26 12:19:04] USER: deals
+[2026-07-26 12:19:04] BOT:  🔥 Today's Special Deals:
+  1. Combo: Get any Medium Pizza + Drink + Extra Cheese for 15% off!
+  2. Family: Get 2 Large Pizzas + 2 Free Drinks for $30.00!
+Type 'combo' or 'family' to select a deal, or 'order' for a custom pizza.
+
+[2026-07-26 12:20:01] USER: Family
+[2026-07-26 12:20:01] BOT:  --- ORDER SUMMARY (FAMILY DEAL) ---
+• 2x Large Pizzas + 2 Free Drinks
+• Total Amount: $30.00
+------------------------------------
+Type 'yes' to place the order, or 'cancel' to abort.
+
+[2026-07-26 12:20:04] USER: yes
+[2026-07-26 12:20:04] BOT:  🎉 Order placed successfully! Total charged: $30.00. Your meal will be ready in 20 minutes!
+
+[2026-07-26 12:20:19] USER: order
+[2026-07-26 12:20:19] BOT:  Great! Which pizza would you like? (Margherita, Pepperoni, Veggie, BBQ Chicken, Paneer Tikka, or Hawaiian)
+
+[2026-07-26 12:20:28] USER: BBQ Chicken
+[2026-07-26 12:20:28] BOT:  Awesome! What size would you like for your Bbq Chicken? (Small, Medium, Large)
+
+[2026-07-26 12:20:31] USER: large
+[2026-07-26 12:20:31] BOT:  Would you like an extra topping? (Extra Cheese, Mushrooms, Olives, Jalapenos, or None)
+
+[2026-07-26 12:20:48] USER: extra cheese
+[2026-07-26 12:20:48] BOT:  Would you like a drink? (Coke, Sprite, Iced Tea, Water, or None)
+
+[2026-07-26 12:20:54] USER: coke
+[2026-07-26 12:20:54] BOT:  --- ORDER SUMMARY ---
+• Pizza: Large Bbq Chicken
+• Topping: Extra Cheese
+• Drink: Coke
+-----------------------------
+Total Amount: $23.50
+
+Type 'yes' to place the order, or 'cancel' to abort.
+
+[2026-07-26 12:21:08] USER: yes
+[2026-07-26 12:21:08] BOT:  🎉 Order placed successfully! Total charged: $23.50. Your meal will be ready in 20 minutes!
+
+[2026-07-26 12:21:28] USER: history
+[2026-07-26 12:21:28] BOT:  📜 Your Past Orders:
+  - 2X Large Pizzas ($30.00)
+  - Bbq Chicken ($23.50)
+
+[2026-07-26 12:21:45] USER: exit
+[2026-07-26 12:21:45] BOT:  Thank you for visiting DecodeLabs Pizzeria! Have a great day!
+
